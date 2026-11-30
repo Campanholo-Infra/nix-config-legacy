@@ -46,6 +46,7 @@ in
   };
   # Without a desktop nothing activates upower over D-Bus, so it would never see the battery run down.
   systemd.services.upower.wantedBy = [ "multi-user.target" ];
+  hardware.graphics.enable = true;
   zramSwap.enable = true;
   # Leave RAM outside users' workloads even if their zram pages don't compress.
   systemd.slices.user.sliceConfig = {
