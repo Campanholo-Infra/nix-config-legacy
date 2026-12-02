@@ -146,7 +146,11 @@ in
     isolino = {
       uid = 1000;
       openssh.authorizedKeys.keys = [ isolinoKey ];
-      packages = [ llmAgents.agent-browser ];
+      packages = [
+        llmAgents.agent-browser
+        # T3's Antigravity provider runs the agy on PATH, instead of asking to download a runtime it would keep updated.
+        llmAgents.antigravity-cli
+      ];
       linger = true;
     };
     lavietos = {
