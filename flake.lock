@@ -128,11 +128,11 @@
     "impeccable": {
       "flake": false,
       "locked": {
-        "lastModified": 1796795572,
-        "narHash": "sha256-2ftOyxYgJPygYZpkLsGX8+gpOCd+Z1v5GEkK9pyQTmU=",
+        "lastModified": 1796892588,
+        "narHash": "sha256-p7+MM8I7uiWNkiflvXA/6qRktjqpQ9YyCzTDxa7TsMk=",
         "owner": "pbakaus",
         "repo": "impeccable",
-        "rev": "42e0bfe1ac323489c95d2aff75a862ce8af8a0f5",
+        "rev": "ea6c368455ab63a77ae59aabe933fa560691c019",
         "type": "github"
       },
       "original": {
@@ -173,11 +173,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796792849,
-        "narHash": "sha256-RQvF2qudZXN5NpylaHYbJDS5gL2hQreVGuPp1517AmM=",
+        "lastModified": 1796892309,
+        "narHash": "sha256-wXvZDH4OY4dFYOuGhD0nlzorXDypJL15cLWxl8DyA7U=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "995bca0358199f071666a1cb9039f243f92515e8",
+        "rev": "e641f80b4ed274d2eafaadef87d9fa8590edd6a0",
         "type": "github"
       },
       "original": {
@@ -189,11 +189,11 @@
     "mattpocock-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1796721584,
-        "narHash": "sha256-s94/7q35fb6EYrElqOZpOhc2SgxzG1WYgCCIiya75yM=",
+        "lastModified": 1796894158,
+        "narHash": "sha256-40bcWR+l4kz/PwksVFfNvsf/Il3ByhYYqUK0TOUtrAE=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "9169c92c5e536f285f006f878095963b4afc675e",
+        "rev": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
         "type": "github"
       },
       "original": {
