@@ -6,7 +6,7 @@
   ...
 }:
 let
-  isolinoKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHmdvVI+bCuVV30u90N68GFXu4SY439a9wKV1SOIr7Rs isolino@MONSTRAO";
+  isolinoKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGA9XhvhWBNeppcuVvU3TonQoZeUTbUCk2WFpzf6SQiU isolino@travel";
   llmAgents = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system};
   uid = user: toString config.users.users.${user}.uid;
   servePort = user: "4${uid user}";
