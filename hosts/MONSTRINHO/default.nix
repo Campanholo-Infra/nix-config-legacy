@@ -160,7 +160,14 @@ in
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJU9VqlHeLAvukPFLKW8vN4BedMxQBasFvn6JYD4NCZe"
       ];
       packages = [
-        pkgs.python3
+        # Python 3.14.11's docs, which the profile installs, don't build: Sphinx looks for Doc/tools in the source root.
+        # Back to pkgs.python3 once nixos-unstable has https://github.com/NixOS/nixpkgs/commit/12ac6567e2.
+        (
+          pkgs.python3
+          // {
+            doc = pkgs.python3.doc.overrideAttrs { preBuildSphinx = "ln -s Doc/tools tools"; };
+          }
+        )
         llmAgents.hermes-agent
       ];
       linger = true;
