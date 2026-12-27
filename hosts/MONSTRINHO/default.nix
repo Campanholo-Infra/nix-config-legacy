@@ -60,13 +60,13 @@ in
     MemoryMax = "3G";
   };
   # T3 sizes app-t3code-agents.slice from physical RAM (5.6 GiB here) and doesn't rewrite its parent, so bound each
-  # user's agents and terminals here, isolino's Rex included. Both users' (2 × 2G), the T3 servers and lavietos's Hermes
-  # (~1.1G) fit under the shared cap, so a busy agent can't make the T3 servers thrash.
+  # user's agents and terminals here, isolino's Rex included. Both users' limits (2 × 3.5G) can add up to more than
+  # user.slice's shared 6G, which still applies: if both are busy, the T3 servers and lavietos's Hermes can thrash too.
   # oomd kills the agent under pressure, or all of Rex (one cgroup), and T3 fails its turn for Claude and pi. 80%: at
   # 40%, oomd killed an agent running `nix flake check` that wasn't starved.
   systemd.user.slices.app-t3code.sliceConfig = {
-    MemoryHigh = "1792M";
-    MemoryMax = "2G";
+    MemoryHigh = "3G";
+    MemoryMax = "3584M";
     MemorySwapMax = "768M";
     ManagedOOMMemoryPressure = "kill";
     ManagedOOMMemoryPressureLimit = "80%";
